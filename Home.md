@@ -4,6 +4,6 @@ Specreduce is an Astropy affiliated package with the goal of providing a shared 
 [[Objectives]]
 
 Links:
-* [[Spectroscopic Sprint  
+* [[Spectroscopic Sprint: 6-10 Apr, CCA]] 
 * [[An initial brainstorm of ideas for what needs to be in specreduce]]
 * [[Examples of Spectroscopic reduction codes]]
