@@ -6,6 +6,7 @@ Other spectroscopic reduction packages and related software:
 * https://github.com/soar-telescope/goodman
 * https://github.com/crawfordsm/pyspectrograph
 * https://github.com/cylammarco/ASPIRED
+* https://github.com/GeminiDRSoftware/DRAGONS/tree/spectroscopy  (see gempy/library & geminidr/core/primitives_spect.py)
 
 
 Useful links:
