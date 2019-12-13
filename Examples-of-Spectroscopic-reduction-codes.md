@@ -5,6 +5,7 @@ Other spectroscopic reduction packages and related software:
 * https://github.com/TheAstroFactory/pydis
 * https://github.com/soar-telescope/goodman
 * https://github.com/crawfordsm/pyspectrograph
+* https://github.com/cylammarco/ASPIRED
 
 
 Useful links:
