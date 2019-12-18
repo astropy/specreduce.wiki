@@ -6,7 +6,7 @@ Objectives
 * Provide a package that is well documented and tested
 
 The minimum functionality for a version 1.0 release is currently being tracked in the project plan:
-[Project plan | https://github.com/astropy/specreduce/projects] 
+[Project plan](https://github.com/astropy/specreduce/projects)
 
 ## Objectives for Jan-Mar 2020
 * Develop 3 notebooks that outline a spectroscopic reduction workflows
